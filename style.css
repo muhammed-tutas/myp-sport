@@ -1,0 +1,35 @@
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--kirmizi:#e3141b;--siyah:#151515;--gri:#efeff0}
+body{font:16px/1.6 'Open Sans',sans-serif;color:var(--siyah);background:#fff}
+h1,h2,h3,.logo,.kategoriler button{font-family:Oswald,Impact,sans-serif;line-height:1.15}
+em{font-style:normal;color:var(--kirmizi)}
+.ust{display:flex;justify-content:space-between;background:var(--kirmizi);color:#fff;padding:6px 8%;font-size:13px}
+nav{display:flex;flex-wrap:wrap;gap:28px;align-items:center;background:var(--siyah);padding:16px 8%}
+nav a{color:#fff;text-decoration:none}
+.logo{color:#fff;font-size:26px;margin-right:auto}
+.hero{min-height:460px;display:flex;align-items:center;padding:40px 8%;background:url(img/hero.jpg) right/cover,linear-gradient(110deg,#fff,#d9d9dc)}
+h1{font-size:clamp(38px,7vw,76px);margin-bottom:28px}
+.btn{display:inline-block;background:var(--kirmizi);color:#fff;border:0;padding:12px 24px;font-weight:600;text-decoration:none;cursor:pointer}
+.kategoriler{display:grid;grid-template-columns:2fr 1fr 1fr;gap:20px}
+.kategoriler button{height:240px;border:0;background:var(--gri);font-size:32px;text-align:left;padding:24px;display:flex;align-items:flex-end;cursor:pointer}
+section{padding:48px 8%}
+h2{text-align:center;font-size:34px;margin-bottom:24px}
+.arac{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-bottom:24px}
+input,select{padding:10px;border:1px solid #bbb;font:inherit}
+.izgara{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:20px}
+.kart{border:1px solid #ddd;padding:24px;text-align:center}
+.kart button{margin-top:10px}
+button:disabled{background:#999;cursor:default}
+li{list-style:none;border-bottom:1px solid #ddd;padding:8px 0}
+#sepet{background:var(--gri)}
+#toplam{margin:14px 0;font-weight:600}
+@media(max-width:700px){.kategoriler{grid-template-columns:1fr}.ust{flex-direction:column}}
+.kart img{width:100%;aspect-ratio:2/3;object-fit:contain;background:var(--gri);margin-bottom:12px}
+.logo span{background:var(--kirmizi);padding:2px 10px;font-style:italic}
+.hero{background:url(img/forma.jpg) right center/auto 100% no-repeat,#e4e4e6}
+.kategoriler button{color:#fff;background:linear-gradient(transparent 45%,#000b),var(--img) center 20%/cover}
+.kategoriler [data-kat=giyim]{--img:url(img/urun3.jpg)}
+.kategoriler [data-kat=ayakkabi]{--img:url(img/kosu.jpg)}
+.kategoriler [data-kat=ekipman]{--img:url(img/top.jpg)}
+#ekleMesaj{text-align:center}
+@media(max-width:800px){.hero{background-size:cover}.hero h1{color:#fff;text-shadow:0 2px 8px #000}}

@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MYP Spor Mağazası</title>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="ust"><span>İade süresi 30 güne uzatıldı.</span><span>info@myp.example</span></div>
+<nav><b class="logo"><span>MYP</span> SPOR</b>
+  <a href="#urunler">Ürünler</a><a href="#sepet">Sepet (<span id="adet">0</span>)</a><a href="#yeni">Ürün ekle</a><a href="#rapor">Stok ve ciro</a>
+</nav>
+
+<header class="hero">
+  <div><h1>YENİ <em>KOLEKSİYON</em><br>EN İYİ MARKALAR<em>.</em></h1>
+  <a class="btn" href="#urunler">Alışverişe başla</a></div>
+</header>
+
+<section class="kategoriler">
+  <button data-kat="giyim">YENİ GELENLER<em>.</em></button>
+  <button data-kat="ayakkabi">SPOR AYAKKABI<em>.</em></button>
+  <button data-kat="ekipman">EKİPMAN<em>.</em></button>
+</section>
+
+<section id="urunler">
+  <h2>ÜRÜNLER<em>.</em></h2>
+  <div class="arac">
+    <input id="ara" placeholder="Ürün ara" aria-label="Ürün ara">
+    <select id="sirala" aria-label="Sırala">
+      <option value="ad">Ada göre</option><option value="artan">Fiyat artan</option><option value="azalan">Fiyat azalan</option>
+    </select>
+    <button class="btn" id="tumu">Tümünü göster</button>
+  </div>
+  <div id="liste" class="izgara"></div>
+</section>
+
+<section id="sepet">
+  <h2>SEPET<em>.</em></h2>
+  <ul id="sepetListe"></ul>
+  <label>İndirim kodu <input id="kod" placeholder="SPOR10"></label>
+  <p id="toplam"></p>
+  <button class="btn" id="satis">Satışı tamamla</button>
+  <p id="mesaj" role="status"></p>
+</section>
+
+<section id="yeni">
+  <h2>ÜRÜN EKLE<em>.</em></h2>
+  <div class="arac">
+    <input id="yAd" placeholder="Ürün adı" aria-label="Ürün adı">
+    <select id="yKat" aria-label="Kategori"><option value="giyim">Giyim</option><option value="ayakkabi">Ayakkabı</option><option value="ekipman">Ekipman</option></select>
+    <input id="yFiyat" type="number" min="1" placeholder="Fiyat (TL)" aria-label="Fiyat">
+    <input id="yStok" type="number" min="0" placeholder="Stok" aria-label="Stok">
+    <input id="yResim" type="file" accept="image/*" aria-label="Ürün fotoğrafı">
+    <button class="btn" id="ekle">Ürünü ekle</button>
+  </div>
+  <p id="ekleMesaj" role="status"></p>
+</section>
+
+<section id="rapor">
+  <h2>STOK VE CİRO<em>.</em></h2>
+  <p id="ozet"></p>
+  <ul id="kritik"></ul>
+</section>
+<script src="urunler.js"></script>
+<script src="sepet.js"></script>
+<script src="rapor.js"></script>
+</body>
+</html>
